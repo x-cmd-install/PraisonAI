@@ -14,13 +14,13 @@ x install PraisonAI
 
 ## Code insight
 
-Total: **1,287,133** lines of code across **6730** files in the top 5 languages.
+Total: **1,287,354** lines of code across **6743** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,011,993 | 76,051 | 206,139 | 5557 |
-| TypeScript | 135,903 | 41,645 | 21,489 | 878 |
-| Json | 74,490 | 0 | 3 | 66 |
+| Python | 1,012,247 | 75,985 | 206,207 | 5569 |
+| TypeScript | 135,866 | 41,626 | 21,489 | 879 |
+| Json | 74,492 | 0 | 3 | 66 |
 | Rust | 28,568 | 2,104 | 5,390 | 102 |
 | Yaml | 10,906 | 633 | 986 | 127 |
 
@@ -32,37 +32,37 @@ Total: **1,287,133** lines of code across **6730** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.8.2` (2026-11-25)
+- **Latest**: `v4.8.3` (2026-11-28)
 - **Last commit**: 2026-11-28
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 9,394 · **Forks**: 1,529 · **Open issues**: 2,509 · **Contributors**: 84
+- **Stars**: 9,702 · **Forks**: 1,587 · **Open issues**: 2,517 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 870 · **Merged PRs**: 3678 · **Open PRs**: 27 · **Closed issues**: 2376 · **Open issues**: 133 · **Commits**: 11794
+- **Releases**: 871 · **Merged PRs**: 3704 · **Open PRs**: 11 · **Closed issues**: 2379 · **Open issues**: 138 · **Commits**: 11890
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 8 | 472 | 27 | 105 | 52 | 1461 |
-| last60d | 2026-09-29 | 19 | 767 | 27 | 341 | 68 | 3022 |
-| 90d | 2026-08-30 | 25 | 1198 | 27 | 600 | 86 | 4268 |
-| last180d | 2026-06-01 | 100 | 2707 | 27 | 1812 | 99 | 11376 |
-| 360d | 2025-12-03 | 100 | 3003 | 27 | 2090 | 112 | 13889 |
-| last720d | 2024-12-08 | 100 | 3547 | 27 | 2315 | 132 | 11444 |
+| 30d | 2026-10-30 | 9 | 489 | 11 | 101 | 57 | 1256 |
+| last60d | 2026-09-30 | 19 | 780 | 11 | 334 | 72 | 2720 |
+| 90d | 2026-08-31 | 26 | 1221 | 11 | 602 | 91 | 3871 |
+| last180d | 2026-06-02 | 100 | 2726 | 11 | 1814 | 104 | 11401 |
+| 360d | 2025-12-04 | 100 | 3029 | 11 | 2093 | 117 | 13985 |
+| last720d | 2024-12-09 | 100 | 3571 | 11 | 2318 | 137 | 11540 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [PraisonAI-v4.8.2-linux-x64.deb](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.2/PraisonAI-v4.8.2-linux-x64.deb) | 2.2 MiB | `other` |
-| [PraisonAI-v4.8.2-macos-apple-silicon.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.2/PraisonAI-v4.8.2-macos-apple-silicon.dmg) | 1.9 MiB | `native/darwin/x64` |
-| [PraisonAI-v4.8.2-macos-intel.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.2/PraisonAI-v4.8.2-macos-intel.dmg) | 2.0 MiB | `native/darwin/x64` |
-| [PraisonAI-v4.8.2-windows-x64-setup.exe](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.2/PraisonAI-v4.8.2-windows-x64-setup.exe) | 1.4 MiB | `native/win/x64` |
+| [PraisonAI-v4.8.3-linux-x64.deb](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.3/PraisonAI-v4.8.3-linux-x64.deb) | 2.4 MiB | `other` |
+| [PraisonAI-v4.8.3-macos-apple-silicon.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.3/PraisonAI-v4.8.3-macos-apple-silicon.dmg) | 1.9 MiB | `native/darwin/x64` |
+| [PraisonAI-v4.8.3-macos-intel.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.3/PraisonAI-v4.8.3-macos-intel.dmg) | 2.1 MiB | `native/darwin/x64` |
+| [PraisonAI-v4.8.3-windows-x64-setup.exe](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.3/PraisonAI-v4.8.3-windows-x64-setup.exe) | 1.5 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for PraisonAI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:42:19Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:26:28Z._
