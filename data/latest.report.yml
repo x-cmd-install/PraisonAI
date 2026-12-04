@@ -2,29 +2,29 @@ about:
   description: "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
   license: MIT
   homepage: https://praison.ai
-  head: 9f509c5
+  head: afc2f2a
   archived: false
   latestVersion: "v4.8.7"
   latestRelease: "v4.8.7"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:33:06Z
+  collectedAt: 2026-12-04T02:07:28Z
 timeline:
   created: 2024-03-19
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-12-02
   lastRelease: 2026-12-02
   lastPrerelease: 
 popularity:
-  star: 9841
+  star: 9852
   watcher: 71
-  fork: 1629
+  fork: 1635
   release: 875
   contributor: 103
-  pullRequest: 4051
-  issue: 2543
+  pullRequest: 4089
+  issue: 2551
 language:
-  Python: 46916895
-  TypeScript: 6880142
+  Python: 47332561
+  TypeScript: 6885587
   Rust: 1330369
   JavaScript: 526328
   HTML: 199345
@@ -37,79 +37,79 @@ language:
   Ruby: 1196
   Objective-C++: 100
   C++: 82
-totalBytes: 56059130
+totalBytes: 56480241
 recent:
   last30d:
-    since: 2026-11-02
-    release: 12
-    mergedPR: 519
-    openPR: 10
-    closedIssue: 97
-    openIssue: 71
-    commit: 1376
+    since: 2026-11-04
+    release: 11
+    mergedPR: 551
+    openPR: 1
+    closedIssue: 106
+    openIssue: 57
+    commit: 1463
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 22
-    mergedPR: 793
-    openPR: 10
-    closedIssue: 304
-    openIssue: 80
-    commit: 2840
+    mergedPR: 838
+    openPR: 1
+    closedIssue: 319
+    openIssue: 66
+    commit: 2927
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 29
-    mergedPR: 1159
-    openPR: 10
-    closedIssue: 560
-    openIssue: 102
-    commit: 3991
+    mergedPR: 1163
+    openPR: 1
+    closedIssue: 566
+    openIssue: 86
+    commit: 4078
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 100
-    mergedPR: 2766
-    openPR: 10
-    closedIssue: 1796
-    openIssue: 118
-    commit: 11521
+    mergedPR: 2814
+    openPR: 1
+    closedIssue: 1818
+    openIssue: 102
+    commit: 11608
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 100
-    mergedPR: 3095
-    openPR: 10
-    closedIssue: 2105
-    openIssue: 131
-    commit: 14105
+    mergedPR: 3142
+    openPR: 1
+    closedIssue: 2129
+    openIssue: 115
+    commit: 14192
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 100
-    mergedPR: 3637
-    openPR: 10
-    closedIssue: 2330
-    openIssue: 151
-    commit: 11636
+    mergedPR: 3681
+    openPR: 1
+    closedIssue: 2354
+    openIssue: 135
+    commit: 11686
 total:
   release: 875
-  mergedPR: 3770
-  openPR: 10
-  closedIssue: 2391
-  openIssue: 152
-  commit: 11990
+  mergedPR: 3817
+  openPR: 1
+  closedIssue: 2415
+  openIssue: 136
+  commit: 12047
 ---
 path: /home/runner/.x-repo/github.com/MervinPraison/PraisonAI
-collectedAt: 2026-12-02T23:33:27Z
+collectedAt: 2026-12-04T02:08:04Z
 loc:
   Python:
-    code: 1022774
-    comments: 76164
-    blanks: 208083
-    files: 5607
+    code: 1031696
+    comments: 76273
+    blanks: 209738
+    files: 5637
   TypeScript:
-    code: 135968
-    comments: 41630
-    blanks: 21499
-    files: 881
+    code: 136073
+    comments: 41636
+    blanks: 21527
+    files: 882
   Json:
-    code: 74531
+    code: 74550
     comments: 0
     blanks: 3
     files: 66
@@ -229,11 +229,11 @@ loc:
     blanks: 539
     files: 15
 total:
-  code: 1316712
-  comments: 154649
-  blanks: 248594
-  files: 7267
+  code: 1325758
+  comments: 154764
+  blanks: 250277
+  files: 7298
 ---
 
 ---
-{"id":465920912,"author":{"login":"praisonai-triage-agent[bot]","id":272766704,"node_id":"BOT_kgDOEEIW8A","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOLinjCM4bxWOQ","tag_name":"v4.8.7","target_commitish":"main","name":"PraisonAI v4.8.7","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-02T06:53:46Z","updated_at":"2026-12-02T07:15:07Z","published_at":"2026-12-02T06:53:50Z","assets":[{"id":821052080,"node_id":"RA_kwDOLinjCM4w8EKw","name":"PraisonAI-v4.8.7-linux-x64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":2482012,"digest":"sha256:25d4c2d343c69a3e12214d1016ad1f724c98a921439de9030ec711d71bded20d","download_count":5,"created_at":"2026-12-02T07:03:57Z","updated_at":"2026-12-02T07:03:58Z"},{"id":821058788,"node_id":"RA_kwDOLinjCM4w8Fzk","name":"PraisonAI-v4.8.7-macos-apple-silicon.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":2036360,"digest":"sha256:a89d63f020ffe4549f78d55684e2f94440f9438f5ed6018f349b965090821703","download_count":6,"created_at":"2026-12-02T07:06:08Z","updated_at":"2026-12-02T07:06:09Z"},{"id":821087992,"node_id":"RA_kwDOLinjCM4w8M74","name":"PraisonAI-v4.8.7-macos-intel.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":2182562,"digest":"sha256:097017c00821e43e2c5280ae04af5d9be1c886c85ec59b9b3e845dd8bd756f76","download_count":3,"created_at":"2026-12-02T07:15:07Z","updated_at":"2026-12-02T07:15:07Z"},{"id":821064592,"node_id":"RA_kwDOLinjCM4w8HOQ","name":"PraisonAI-v4.8.7-windows-x64-setup.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":1525293,"digest":"sha256:afaa37cdcb971dbea39888dab9476b6dfb1304cd83a2e0c92f9355634d21b529","download_count":9,"created_at":"2026-12-02T07:07:56Z","updated_at":"2026-12-02T07:07:56Z"}],"body":"Release v4.8.7"}
+{"id":465920912,"author":{"login":"praisonai-triage-agent[bot]","id":272766704,"node_id":"BOT_kgDOEEIW8A","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOLinjCM4bxWOQ","tag_name":"v4.8.7","target_commitish":"main","name":"PraisonAI v4.8.7","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-02T06:53:46Z","updated_at":"2026-12-02T07:15:07Z","published_at":"2026-12-02T06:53:50Z","assets":[{"id":821052080,"node_id":"RA_kwDOLinjCM4w8EKw","name":"PraisonAI-v4.8.7-linux-x64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":2482012,"digest":"sha256:25d4c2d343c69a3e12214d1016ad1f724c98a921439de9030ec711d71bded20d","download_count":8,"created_at":"2026-12-02T07:03:57Z","updated_at":"2026-12-02T07:03:58Z"},{"id":821058788,"node_id":"RA_kwDOLinjCM4w8Fzk","name":"PraisonAI-v4.8.7-macos-apple-silicon.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":2036360,"digest":"sha256:a89d63f020ffe4549f78d55684e2f94440f9438f5ed6018f349b965090821703","download_count":10,"created_at":"2026-12-02T07:06:08Z","updated_at":"2026-12-02T07:06:09Z"},{"id":821087992,"node_id":"RA_kwDOLinjCM4w8M74","name":"PraisonAI-v4.8.7-macos-intel.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":2182562,"digest":"sha256:097017c00821e43e2c5280ae04af5d9be1c886c85ec59b9b3e845dd8bd756f76","download_count":5,"created_at":"2026-12-02T07:15:07Z","updated_at":"2026-12-02T07:15:07Z"},{"id":821064592,"node_id":"RA_kwDOLinjCM4w8HOQ","name":"PraisonAI-v4.8.7-windows-x64-setup.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":1525293,"digest":"sha256:afaa37cdcb971dbea39888dab9476b6dfb1304cd83a2e0c92f9355634d21b529","download_count":16,"created_at":"2026-12-02T07:07:56Z","updated_at":"2026-12-02T07:07:56Z"}],"body":"Release v4.8.7"}
