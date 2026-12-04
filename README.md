@@ -14,13 +14,13 @@ x install PraisonAI
 
 ## Code insight
 
-Total: **1,298,048** lines of code across **6784** files in the top 5 languages.
+Total: **1,307,094** lines of code across **6815** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,022,774 | 76,164 | 208,083 | 5607 |
-| TypeScript | 135,968 | 41,630 | 21,499 | 881 |
-| Json | 74,531 | 0 | 3 | 66 |
+| Python | 1,031,696 | 76,273 | 209,738 | 5637 |
+| TypeScript | 136,073 | 41,636 | 21,527 | 882 |
+| Json | 74,550 | 0 | 3 | 66 |
 | Rust | 28,568 | 2,104 | 5,390 | 102 |
 | Yaml | 10,931 | 635 | 986 | 128 |
 
@@ -33,27 +33,27 @@ Total: **1,298,048** lines of code across **6784** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.8.7` (2026-12-02)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 9,841 · **Forks**: 1,629 · **Open issues**: 2,543 · **Contributors**: 103
+- **Stars**: 9,852 · **Forks**: 1,635 · **Open issues**: 2,551 · **Contributors**: 103
 
 ## Totals (cumulative)
 
-- **Releases**: 875 · **Merged PRs**: 3770 · **Open PRs**: 10 · **Closed issues**: 2391 · **Open issues**: 152 · **Commits**: 11990
+- **Releases**: 875 · **Merged PRs**: 3817 · **Open PRs**: 1 · **Closed issues**: 2415 · **Open issues**: 136 · **Commits**: 12047
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 12 | 519 | 10 | 97 | 71 | 1376 |
-| last60d | 2026-10-03 | 22 | 793 | 10 | 304 | 80 | 2840 |
-| 90d | 2026-09-03 | 29 | 1159 | 10 | 560 | 102 | 3991 |
-| last180d | 2026-06-05 | 100 | 2766 | 10 | 1796 | 118 | 11521 |
-| 360d | 2025-12-07 | 100 | 3095 | 10 | 2105 | 131 | 14105 |
-| last720d | 2024-12-12 | 100 | 3637 | 10 | 2330 | 151 | 11636 |
+| 30d | 2026-11-04 | 11 | 551 | 1 | 106 | 57 | 1463 |
+| last60d | 2026-10-05 | 22 | 838 | 1 | 319 | 66 | 2927 |
+| 90d | 2026-09-05 | 29 | 1163 | 1 | 566 | 86 | 4078 |
+| last180d | 2026-06-07 | 100 | 2814 | 1 | 1818 | 102 | 11608 |
+| 360d | 2025-12-09 | 100 | 3142 | 1 | 2129 | 115 | 14192 |
+| last720d | 2024-12-14 | 100 | 3681 | 1 | 2354 | 135 | 11686 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for PraisonAI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:33:34Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:08:12Z._
