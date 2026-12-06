@@ -38,22 +38,22 @@ Total: **1,307,584** lines of code across **6817** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,859 · **Forks**: 1,639 · **Open issues**: 2,558 · **Contributors**: 104
+- **Stars**: 9,867 · **Forks**: 1,638 · **Open issues**: 2,569 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 875 · **Merged PRs**: 3823 · **Open PRs**: 7 · **Closed issues**: 2467 · **Open issues**: 91 · **Commits**: 12055
+- **Releases**: 875 · **Merged PRs**: 3823 · **Open PRs**: 19 · **Closed issues**: 2468 · **Open issues**: 101 · **Commits**: 12055
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 11 | 543 | 7 | 110 | 49 | 1480 |
-| last60d | 2026-10-06 | 22 | 844 | 7 | 335 | 57 | 2944 |
-| 90d | 2026-09-06 | 28 | 1155 | 7 | 584 | 67 | 4095 |
-| last180d | 2026-06-08 | 100 | 2817 | 7 | 1852 | 74 | 11625 |
-| 360d | 2025-12-10 | 100 | 3148 | 7 | 2171 | 80 | 14209 |
-| last720d | 2024-12-15 | 100 | 3687 | 7 | 2405 | 91 | 11694 |
+| 30d | 2026-11-06 | 10 | 538 | 19 | 103 | 60 | 1422 |
+| last60d | 2026-10-07 | 22 | 823 | 19 | 336 | 67 | 2551 |
+| 90d | 2026-09-07 | 28 | 1133 | 19 | 576 | 77 | 3689 |
+| last180d | 2026-06-09 | 100 | 2815 | 19 | 1848 | 84 | 11450 |
+| 360d | 2025-12-11 | 100 | 3148 | 19 | 2172 | 90 | 13955 |
+| last720d | 2024-12-16 | 100 | 3687 | 19 | 2406 | 101 | 11694 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for PraisonAI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:48:46Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:22:25Z._
