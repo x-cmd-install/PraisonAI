@@ -14,15 +14,15 @@ x install PraisonAI
 
 ## Code insight
 
-Total: **1,310,171** lines of code across **6833** files in the top 5 languages.
+Total: **1,330,370** lines of code across **6941** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,034,147 | 76,314 | 210,388 | 5652 |
+| Python | 1,053,293 | 76,770 | 214,463 | 5757 |
 | TypeScript | 136,592 | 41,655 | 21,573 | 884 |
 | Json | 74,655 | 0 | 3 | 67 |
-| Rust | 28,568 | 2,104 | 5,390 | 102 |
-| Yaml | 10,931 | 635 | 986 | 128 |
+| Rust | 28,569 | 2,106 | 5,390 | 102 |
+| Yaml | 11,003 | 647 | 986 | 131 |
 
 ## Source
 
@@ -32,37 +32,37 @@ Total: **1,310,171** lines of code across **6833** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.8.7` (2026-12-02)
-- **Last commit**: 2026-12-08
+- **Latest**: `v4.8.10` (2026-12-08)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 9,873 · **Forks**: 1,649 · **Open issues**: 2,599 · **Contributors**: 108
+- **Stars**: 9,879 · **Forks**: 1,655 · **Open issues**: 2,614 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 875 · **Merged PRs**: 3858 · **Open PRs**: 26 · **Closed issues**: 2475 · **Open issues**: 124 · **Commits**: 12098
+- **Releases**: 878 · **Merged PRs**: 3972 · **Open PRs**: 16 · **Closed issues**: 2486 · **Open issues**: 128 · **Commits**: 12226
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 10 | 563 | 26 | 101 | 81 | 1507 |
-| last60d | 2026-10-09 | 21 | 831 | 26 | 327 | 89 | 2636 |
-| 90d | 2026-09-09 | 28 | 1101 | 26 | 572 | 100 | 3774 |
-| last180d | 2026-06-11 | 100 | 2843 | 26 | 1847 | 107 | 11535 |
-| 360d | 2025-12-13 | 100 | 3183 | 26 | 2181 | 113 | 14040 |
-| last720d | 2024-12-18 | 100 | 3722 | 26 | 2413 | 124 | 11737 |
+| 30d | 2026-11-09 | 13 | 673 | 16 | 108 | 85 | 1745 |
+| last60d | 2026-10-10 | 24 | 942 | 16 | 334 | 92 | 2874 |
+| 90d | 2026-09-10 | 31 | 1199 | 16 | 575 | 104 | 4012 |
+| last180d | 2026-06-12 | 100 | 2932 | 16 | 1845 | 111 | 11773 |
+| 360d | 2025-12-14 | 100 | 3297 | 16 | 2192 | 117 | 14278 |
+| last720d | 2024-12-19 | 100 | 3836 | 16 | 2424 | 128 | 11863 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [PraisonAI-v4.8.7-linux-x64.deb](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.7/PraisonAI-v4.8.7-linux-x64.deb) | 2.4 MiB | `other` |
-| [PraisonAI-v4.8.7-macos-apple-silicon.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.7/PraisonAI-v4.8.7-macos-apple-silicon.dmg) | 1.9 MiB | `native/darwin/x64` |
-| [PraisonAI-v4.8.7-macos-intel.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.7/PraisonAI-v4.8.7-macos-intel.dmg) | 2.1 MiB | `native/darwin/x64` |
-| [PraisonAI-v4.8.7-windows-x64-setup.exe](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.7/PraisonAI-v4.8.7-windows-x64-setup.exe) | 1.5 MiB | `native/win/x64` |
+| [PraisonAI-v4.8.10-linux-x64.deb](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-linux-x64.deb) | 2.4 MiB | `other` |
+| [PraisonAI-v4.8.10-macos-apple-silicon.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-macos-apple-silicon.dmg) | 1.9 MiB | `native/darwin/x64` |
+| [PraisonAI-v4.8.10-macos-intel.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-macos-intel.dmg) | 2.1 MiB | `native/darwin/x64` |
+| [PraisonAI-v4.8.10-windows-x64-setup.exe](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-windows-x64-setup.exe) | 1.5 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for PraisonAI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:10:43Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:11:43Z._

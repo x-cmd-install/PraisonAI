@@ -14,15 +14,15 @@ x install PraisonAI
 
 ## 代码洞察
 
-合计: **1,310,171** 行代码（覆盖前 5 种语言、共 **6833** 个文件）。
+合计: **1,330,370** 行代码（覆盖前 5 种语言、共 **6941** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 1,034,147 | 76,314 | 210,388 | 5652 |
+| Python | 1,053,293 | 76,770 | 214,463 | 5757 |
 | TypeScript | 136,592 | 41,655 | 21,573 | 884 |
 | Json | 74,655 | 0 | 3 | 67 |
-| Rust | 28,568 | 2,104 | 5,390 | 102 |
-| Yaml | 10,931 | 635 | 986 | 128 |
+| Rust | 28,569 | 2,106 | 5,390 | 102 |
+| Yaml | 11,003 | 647 | 986 | 131 |
 
 ## 源代码
 
@@ -32,37 +32,37 @@ x install PraisonAI
 
 ## 发布
 
-- **最新版本**: `v4.8.7` (2026-12-02)
-- **最近提交**: 2026-12-08
+- **最新版本**: `v4.8.10` (2026-12-08)
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 9,873 · **Fork**: 1,649 · **开放 issue**: 2,599 · **贡献者**: 108
+- **Star**: 9,879 · **Fork**: 1,655 · **开放 issue**: 2,614 · **贡献者**: 111
 
 ## 累计统计
 
-- **发布数**: 875 · **已合并 PR**: 3858 · **开放 PR**: 26 · **已关闭 issue**: 2475 · **开放 issue**: 124 · **提交数**: 12098
+- **发布数**: 878 · **已合并 PR**: 3972 · **开放 PR**: 16 · **已关闭 issue**: 2486 · **开放 issue**: 128 · **提交数**: 12226
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 10 | 563 | 26 | 101 | 81 | 1507 |
-| last60d | 2026-10-09 | 21 | 831 | 26 | 327 | 89 | 2636 |
-| 90d | 2026-09-09 | 28 | 1101 | 26 | 572 | 100 | 3774 |
-| last180d | 2026-06-11 | 100 | 2843 | 26 | 1847 | 107 | 11535 |
-| 360d | 2025-12-13 | 100 | 3183 | 26 | 2181 | 113 | 14040 |
-| last720d | 2024-12-18 | 100 | 3722 | 26 | 2413 | 124 | 11737 |
+| 30d | 2026-11-09 | 13 | 673 | 16 | 108 | 85 | 1745 |
+| last60d | 2026-10-10 | 24 | 942 | 16 | 334 | 92 | 2874 |
+| 90d | 2026-09-10 | 31 | 1199 | 16 | 575 | 104 | 4012 |
+| last180d | 2026-06-12 | 100 | 2932 | 16 | 1845 | 111 | 11773 |
+| 360d | 2025-12-14 | 100 | 3297 | 16 | 2192 | 117 | 14278 |
+| last720d | 2024-12-19 | 100 | 3836 | 16 | 2424 | 128 | 11863 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [PraisonAI-v4.8.7-linux-x64.deb](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.7/PraisonAI-v4.8.7-linux-x64.deb) | 2.4 MiB | `other` |
-| [PraisonAI-v4.8.7-macos-apple-silicon.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.7/PraisonAI-v4.8.7-macos-apple-silicon.dmg) | 1.9 MiB | `native/darwin/x64` |
-| [PraisonAI-v4.8.7-macos-intel.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.7/PraisonAI-v4.8.7-macos-intel.dmg) | 2.1 MiB | `native/darwin/x64` |
-| [PraisonAI-v4.8.7-windows-x64-setup.exe](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.7/PraisonAI-v4.8.7-windows-x64-setup.exe) | 1.5 MiB | `native/win/x64` |
+| [PraisonAI-v4.8.10-linux-x64.deb](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-linux-x64.deb) | 2.4 MiB | `other` |
+| [PraisonAI-v4.8.10-macos-apple-silicon.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-macos-apple-silicon.dmg) | 1.9 MiB | `native/darwin/x64` |
+| [PraisonAI-v4.8.10-macos-intel.dmg](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-macos-intel.dmg) | 2.1 MiB | `native/darwin/x64` |
+| [PraisonAI-v4.8.10-windows-x64-setup.exe](https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-windows-x64-setup.exe) | 1.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ PraisonAI 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T12:10:45Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:11:44Z._
