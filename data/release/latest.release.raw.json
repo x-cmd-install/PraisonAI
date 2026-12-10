@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2485772,
       "digest": "sha256:1bac980f55bbbbba012503beee10f26ae2bb3ba928c00917a9d568c78d58fcc7",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-08T19:49:00Z",
       "updated_at": "2026-12-08T19:49:00Z",
       "browser_download_url": "https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-linux-x64.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2042161,
       "digest": "sha256:ab7f92a7e1c247537fdb4667d60722b438cd9e0d79c16cfdb2f65f35dfaff941",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-08T19:52:09Z",
       "updated_at": "2026-12-08T19:52:10Z",
       "browser_download_url": "https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-macos-apple-silicon.dmg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2183098,
       "digest": "sha256:8cfc0ce376a0d14b7bde1c217ba50ae66238b3cc17052a6bccd45c721ec98f77",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-08T20:00:37Z",
       "updated_at": "2026-12-08T20:00:37Z",
       "browser_download_url": "https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-macos-intel.dmg"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1529638,
       "digest": "sha256:1a6b877f86701c3c9975226494d1f605249db7be0ba9fdd1776cc00c64f85288",
-      "download_count": 6,
+      "download_count": 30,
       "created_at": "2026-12-08T19:48:51Z",
       "updated_at": "2026-12-08T19:48:52Z",
       "browser_download_url": "https://github.com/MervinPraison/PraisonAI/releases/download/v4.8.10/PraisonAI-v4.8.10-windows-x64-setup.exe"
