@@ -1,0 +1,241 @@
+about:
+  description: "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer."
+  license: MIT
+  homepage: https://praison.ai
+  head: 0bf3bdf
+  archived: false
+  latestVersion: "v4.14.0"
+  latestRelease: "v4.14.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:58:23Z
+timeline:
+  created: 2024-03-19
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 
+popularity:
+  star: 10683
+  watcher: 77
+  fork: 1795
+  release: 897
+  contributor: 169
+  pullRequest: 5814
+  issue: 2875
+language:
+  Python: 63651810
+  TypeScript: 13587042
+  Rust: 5020297
+  JavaScript: 1097555
+  HTML: 283050
+  Shell: 103030
+  CSS: 97716
+  Kotlin: 25617
+  PowerShell: 22260
+  Jinja: 11036
+  Go Template: 6810
+  Batchfile: 5796
+  Dockerfile: 4294
+  NSIS: 2659
+  Ruby: 1198
+  Objective-C++: 100
+  C++: 82
+totalBytes: 83920352
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 22
+    mergedPR: 1498
+    openPR: 7
+    closedIssue: 267
+    openIssue: 59
+    commit: 3650
+  last60d:
+    since: 2026-11-03
+    release: 34
+    mergedPR: 2053
+    openPR: 7
+    closedIssue: 416
+    openIssue: 78
+    commit: 5250
+  last90d:
+    since: 2026-10-04
+    release: 44
+    mergedPR: 2330
+    openPR: 7
+    closedIssue: 633
+    openIssue: 82
+    commit: 6603
+  last180d:
+    since: 2026-07-06
+    release: 96
+    mergedPR: 3830
+    openPR: 7
+    closedIssue: 1789
+    openIssue: 86
+    commit: 13112
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 4631
+    openPR: 7
+    closedIssue: 2481
+    openIssue: 86
+    commit: 17227
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 5108
+    openPR: 7
+    closedIssue: 2708
+    openIssue: 86
+    commit: 13934
+total:
+  release: 897
+  mergedPR: 5311
+  openPR: 7
+  closedIssue: 2789
+  openIssue: 86
+  commit: 14453
+---
+path: /home/runner/.x-repo/github.com/MervinPraison/PraisonAI
+collectedAt: 2027-01-02T05:58:50Z
+loc:
+  Python:
+    code: 1349385
+    comments: 81517
+    blanks: 275459
+    files: 6697
+  TypeScript:
+    code: 242741
+    comments: 52315
+    blanks: 31969
+    files: 1624
+  Rust:
+    code: 109361
+    comments: 3637
+    blanks: 12691
+    files: 228
+  Json:
+    code: 83114
+    comments: 0
+    blanks: 3
+    files: 152
+  JavaScript:
+    code: 20538
+    comments: 3100
+    blanks: 1448
+    files: 91
+  Yaml:
+    code: 12042
+    comments: 773
+    blanks: 2376
+    files: 144
+  Jupyter:
+    code: 10139
+    comments: 1650
+    blanks: 1509
+    files: 107
+  Sh:
+    code: 2767
+    comments: 504
+    blanks: 448
+    files: 32
+  Css:
+    code: 2441
+    comments: 588
+    blanks: 335
+    files: 4
+  Toml:
+    code: 1468
+    comments: 326
+    blanks: 220
+    files: 24
+  Svg:
+    code: 1202
+    comments: 40
+    blanks: 7
+    files: 36
+  Html:
+    code: 623
+    comments: 96
+    blanks: 5
+    files: 4
+  Kotlin:
+    code: 514
+    comments: 237
+    blanks: 66
+    files: 10
+  PowerShell:
+    code: 498
+    comments: 52
+    blanks: 106
+    files: 3
+  Xml:
+    code: 287
+    comments: 6
+    blanks: 5
+    files: 12
+  Batch:
+    code: 253
+    comments: 0
+    blanks: 58
+    files: 2
+  Pan:
+    code: 158
+    comments: 0
+    blanks: 16
+    files: 2
+  Ini:
+    code: 72
+    comments: 9
+    blanks: 9
+    files: 3
+  Dockerfile:
+    code: 69
+    comments: 28
+    blanks: 27
+    files: 4
+  Prolog:
+    code: 40
+    comments: 0
+    blanks: 3
+    files: 5
+  Ruby:
+    code: 15
+    comments: 0
+    blanks: 5
+    files: 1
+  CHeader:
+    code: 6
+    comments: 0
+    blanks: 2
+    files: 1
+  ObjectiveCpp:
+    code: 5
+    comments: 0
+    blanks: 1
+    files: 1
+  Autoconf:
+    code: 4
+    comments: 2
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 21036
+    blanks: 6276
+    files: 173
+  Text:
+    code: 0
+    comments: 166
+    blanks: 33
+    files: 13
+total:
+  code: 1858138
+  comments: 180717
+  blanks: 336814
+  files: 9375
+---
+
+---

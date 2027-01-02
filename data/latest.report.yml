@@ -2,12 +2,12 @@ about:
   description: "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer."
   license: MIT
   homepage: https://praison.ai
-  head: 5e878c8
+  head: 0bf3bdf
   archived: false
   latestVersion: "v4.14.0"
   latestRelease: "v4.14.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:41:24Z
+  collectedAt: 2027-01-02T05:58:23Z
 timeline:
   created: 2024-03-19
   lastCommit: 2027-01-01
@@ -15,16 +15,16 @@ timeline:
   lastRelease: 2026-12-31
   lastPrerelease: 
 popularity:
-  star: 10668
+  star: 10683
   watcher: 77
-  fork: 1792
+  fork: 1795
   release: 897
-  contributor: 167
-  pullRequest: 5760
-  issue: 2869
+  contributor: 169
+  pullRequest: 5814
+  issue: 2875
 language:
-  Python: 62966213
-  TypeScript: 13554483
+  Python: 63651810
+  TypeScript: 13587042
   Rust: 5020297
   JavaScript: 1097555
   HTML: 283050
@@ -40,84 +40,84 @@ language:
   Ruby: 1198
   Objective-C++: 100
   C++: 82
-totalBytes: 83202196
+totalBytes: 83920352
 recent:
   last30d:
-    since: 2026-12-02
-    release: 23
-    mergedPR: 1489
-    openPR: 4
-    closedIssue: 264
-    openIssue: 64
-    commit: 3585
+    since: 2026-12-03
+    release: 22
+    mergedPR: 1498
+    openPR: 7
+    closedIssue: 267
+    openIssue: 59
+    commit: 3650
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 34
-    mergedPR: 2010
-    openPR: 4
-    closedIssue: 413
-    openIssue: 83
-    commit: 5185
+    mergedPR: 2053
+    openPR: 7
+    closedIssue: 416
+    openIssue: 78
+    commit: 5250
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 44
-    mergedPR: 2284
-    openPR: 4
-    closedIssue: 625
-    openIssue: 87
-    commit: 6538
+    mergedPR: 2330
+    openPR: 7
+    closedIssue: 633
+    openIssue: 82
+    commit: 6603
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 96
-    mergedPR: 3802
-    openPR: 4
-    closedIssue: 1794
-    openIssue: 91
-    commit: 13047
+    mergedPR: 3830
+    openPR: 7
+    closedIssue: 1789
+    openIssue: 86
+    commit: 13112
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 4582
-    openPR: 4
-    closedIssue: 2470
-    openIssue: 91
-    commit: 17162
+    mergedPR: 4631
+    openPR: 7
+    closedIssue: 2481
+    openIssue: 86
+    commit: 17227
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 5061
-    openPR: 4
-    closedIssue: 2698
-    openIssue: 91
-    commit: 13881
+    mergedPR: 5108
+    openPR: 7
+    closedIssue: 2708
+    openIssue: 86
+    commit: 13934
 total:
   release: 897
-  mergedPR: 5262
-  openPR: 4
-  closedIssue: 2778
-  openIssue: 91
-  commit: 14390
+  mergedPR: 5311
+  openPR: 7
+  closedIssue: 2789
+  openIssue: 86
+  commit: 14453
 ---
 path: /home/runner/.x-repo/github.com/MervinPraison/PraisonAI
-collectedAt: 2027-01-01T06:41:58Z
+collectedAt: 2027-01-02T05:58:50Z
 loc:
   Python:
-    code: 1335068
-    comments: 81196
-    blanks: 272689
-    files: 6673
+    code: 1349385
+    comments: 81517
+    blanks: 275459
+    files: 6697
   TypeScript:
-    code: 242699
-    comments: 52277
-    blanks: 31968
-    files: 1617
+    code: 242741
+    comments: 52315
+    blanks: 31969
+    files: 1624
   Rust:
     code: 109361
     comments: 3637
     blanks: 12691
     files: 228
   Json:
-    code: 83105
+    code: 83114
     comments: 0
     blanks: 3
     files: 152
@@ -223,7 +223,7 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 21034
+    comments: 21036
     blanks: 6276
     files: 173
   Text:
@@ -232,11 +232,11 @@ loc:
     blanks: 33
     files: 13
 total:
-  code: 1843770
-  comments: 180356
-  blanks: 334043
-  files: 9344
+  code: 1858138
+  comments: 180717
+  blanks: 336814
+  files: 9375
 ---
 
 ---
-{"id":505801891,"author":{"login":"praisonai-triage-agent[bot]","id":272766704,"node_id":"BOT_kgDOEEIW8A","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOLinjCM4eJeyj","tag_name":"v4.14.0","target_commitish":"main","name":"PraisonAI v4.14.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T20:22:52Z","updated_at":"2026-12-31T20:47:37Z","published_at":"2026-12-31T20:22:58Z","assets":[{"id":980078223,"node_id":"RA_kwDOLinjCM46as6P","name":"PraisonAI-v4.14.0-linux-x64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":4325952,"digest":"sha256:2ac3f98cf12d6e79584451d6b0a89068bc27c15e295b27c0077b6f8332d23518","download_count":1,"created_at":"2026-12-31T20:30:11Z","updated_at":"2026-12-31T20:30:12Z"},{"id":980078218,"node_id":"RA_kwDOLinjCM46as6K","name":"PraisonAI-v4.14.0-linux-x64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":4333575,"digest":"sha256:8f24412fb32322bc84273447c8b568614fc3aa25abb7e0d825f1de641c0dfce8","download_count":1,"created_at":"2026-12-31T20:30:11Z","updated_at":"2026-12-31T20:30:12Z"},{"id":980098919,"node_id":"RA_kwDOLinjCM46ax9n","name":"PraisonAI-v4.14.0-macos-apple-silicon.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":3479039,"digest":"sha256:cce52dbe38dfd07508c92cc4ab55a7f9ecde3143dbd47d67d41c9864b64aceae","download_count":2,"created_at":"2026-12-31T20:35:15Z","updated_at":"2026-12-31T20:35:15Z"},{"id":980148729,"node_id":"RA_kwDOLinjCM46a-H5","name":"PraisonAI-v4.14.0-macos-intel.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":3733849,"digest":"sha256:4548fd96acecd7e26c59a3b97f8461c768f9ccef04a2da17d7863bc409dd2282","download_count":2,"created_at":"2026-12-31T20:47:29Z","updated_at":"2026-12-31T20:47:37Z"},{"id":980108507,"node_id":"RA_kwDOLinjCM46a0Tb","name":"PraisonAI-v4.14.0-windows-x64-setup.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":2782478,"digest":"sha256:91c9975c677ebf1c41c6f643fad76ee7c4f57c2fe4a96e5edcbe18144907c45b","download_count":8,"created_at":"2026-12-31T20:37:25Z","updated_at":"2026-12-31T20:37:26Z"}],"body":"Upgrade with `pip install -U praisonai`. Packages: praisonai 4.14.0, praisonaiagents 1.14.0, and 0.3.17 of the seven smaller packages.\r\n\r\n## Highlights\r\n- Fast Python mode is now the default: the first streamed word comes sooner and uses less memory.\r\n- A2A and AG-UI: each conversation has its own history, AG-UI passes context and state, and A2A can follow a running task.\r\n- `max_budget` now counts every paid model reply.\r\n- Email bot: can check the sender with your mail server.\r\n- Gateway: sign-in through a trusted proxy, and an emergency stop.\r\n- Typed answers work on LiteLLM models.\r\n\r\n## Before you upgrade\r\n- A workflow YAML file starts a local MCP server only if its command is listed under `mcp.trusted_servers` (or `PRAISONAI_MCP_TRUST`). Without this the agent runs without that server.\r\n- `chat()` and `achat()` no longer strip spaces around an answer.\r\n- Tokens already in `gateway.auth.tokens` become working logins.\r\n- Permission settings that cannot be read stop the run.\r\n- A remote model server in `bot.yaml` or `gateway.yaml` needs its host in `llm.trusted_hosts`.\r\n- A second `start()` of a team no longer resends the first one's messages.\r\n- `tools=[]` means no tools.\r\n- `praisonai run file.yaml` now uses the `framework:` that the file names.\r\n- `Agent(web=True)` now really searches on OpenAI models, billed per search.\r\n- Newer Claude and Gemini models get their real context size, so long chats can cost more.\r\n- A2A and AG-UI clients must send the same conversation id to keep their history.\r\n- To go back to the `openai` package for requests, set `PRAISONAI_NATIVE=0`.\r\n- Grok and Gemini command line agents: the version after this one asks before tools run.\r\n\r\nThank you to everyone who sent fixes and reports: @AyazAI, @AyushRajSinghParihar, @czTangt, @Dhivya-Bharathy, @DX39062, @embrace897, @feiiiiii5, @FFXFF1, @krishna-bairagi, @kstanghere, @no-name-touse, @pgqihere, @PettingFishV, @PHLIH, @prassu017, @qirh, @r1shabhsharma05, @samuelxiong630 and @supportback.","mentions_count":19}
+{"id":505801891,"author":{"login":"praisonai-triage-agent[bot]","id":272766704,"node_id":"BOT_kgDOEEIW8A","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOLinjCM4eJeyj","tag_name":"v4.14.0","target_commitish":"main","name":"PraisonAI v4.14.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T20:22:52Z","updated_at":"2026-12-31T20:47:37Z","published_at":"2026-12-31T20:22:58Z","assets":[{"id":980078223,"node_id":"RA_kwDOLinjCM46as6P","name":"PraisonAI-v4.14.0-linux-x64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":4325952,"digest":"sha256:2ac3f98cf12d6e79584451d6b0a89068bc27c15e295b27c0077b6f8332d23518","download_count":27,"created_at":"2026-12-31T20:30:11Z","updated_at":"2026-12-31T20:30:12Z"},{"id":980078218,"node_id":"RA_kwDOLinjCM46as6K","name":"PraisonAI-v4.14.0-linux-x64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":4333575,"digest":"sha256:8f24412fb32322bc84273447c8b568614fc3aa25abb7e0d825f1de641c0dfce8","download_count":18,"created_at":"2026-12-31T20:30:11Z","updated_at":"2026-12-31T20:30:12Z"},{"id":980098919,"node_id":"RA_kwDOLinjCM46ax9n","name":"PraisonAI-v4.14.0-macos-apple-silicon.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":3479039,"digest":"sha256:cce52dbe38dfd07508c92cc4ab55a7f9ecde3143dbd47d67d41c9864b64aceae","download_count":19,"created_at":"2026-12-31T20:35:15Z","updated_at":"2026-12-31T20:35:15Z"},{"id":980148729,"node_id":"RA_kwDOLinjCM46a-H5","name":"PraisonAI-v4.14.0-macos-intel.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":3733849,"digest":"sha256:4548fd96acecd7e26c59a3b97f8461c768f9ccef04a2da17d7863bc409dd2282","download_count":19,"created_at":"2026-12-31T20:47:29Z","updated_at":"2026-12-31T20:47:37Z"},{"id":980108507,"node_id":"RA_kwDOLinjCM46a0Tb","name":"PraisonAI-v4.14.0-windows-x64-setup.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":2782478,"digest":"sha256:91c9975c677ebf1c41c6f643fad76ee7c4f57c2fe4a96e5edcbe18144907c45b","download_count":27,"created_at":"2026-12-31T20:37:25Z","updated_at":"2026-12-31T20:37:26Z"}],"body":"Upgrade with `pip install -U praisonai`. Packages: praisonai 4.14.0, praisonaiagents 1.14.0, and 0.3.17 of the seven smaller packages.\r\n\r\n## Highlights\r\n- Fast Python mode is now the default: the first streamed word comes sooner and uses less memory.\r\n- A2A and AG-UI: each conversation has its own history, AG-UI passes context and state, and A2A can follow a running task.\r\n- `max_budget` now counts every paid model reply.\r\n- Email bot: can check the sender with your mail server.\r\n- Gateway: sign-in through a trusted proxy, and an emergency stop.\r\n- Typed answers work on LiteLLM models.\r\n\r\n## Before you upgrade\r\n- A workflow YAML file starts a local MCP server only if its command is listed under `mcp.trusted_servers` (or `PRAISONAI_MCP_TRUST`). Without this the agent runs without that server.\r\n- `chat()` and `achat()` no longer strip spaces around an answer.\r\n- Tokens already in `gateway.auth.tokens` become working logins.\r\n- Permission settings that cannot be read stop the run.\r\n- A remote model server in `bot.yaml` or `gateway.yaml` needs its host in `llm.trusted_hosts`.\r\n- A second `start()` of a team no longer resends the first one's messages.\r\n- `tools=[]` means no tools.\r\n- `praisonai run file.yaml` now uses the `framework:` that the file names.\r\n- `Agent(web=True)` now really searches on OpenAI models, billed per search.\r\n- Newer Claude and Gemini models get their real context size, so long chats can cost more.\r\n- A2A and AG-UI clients must send the same conversation id to keep their history.\r\n- To go back to the `openai` package for requests, set `PRAISONAI_NATIVE=0`.\r\n- Grok and Gemini command line agents: the version after this one asks before tools run.\r\n\r\nThank you to everyone who sent fixes and reports: @AyazAI, @AyushRajSinghParihar, @czTangt, @Dhivya-Bharathy, @DX39062, @embrace897, @feiiiiii5, @FFXFF1, @krishna-bairagi, @kstanghere, @no-name-touse, @pgqihere, @PettingFishV, @PHLIH, @prassu017, @qirh, @r1shabhsharma05, @samuelxiong630 and @supportback.","mentions_count":19}

@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4325952,
       "digest": "sha256:2ac3f98cf12d6e79584451d6b0a89068bc27c15e295b27c0077b6f8332d23518",
-      "download_count": 1,
+      "download_count": 27,
       "created_at": "2026-12-31T20:30:11Z",
       "updated_at": "2026-12-31T20:30:12Z",
       "browser_download_url": "https://github.com/MervinPraison/PraisonAI/releases/download/v4.14.0/PraisonAI-v4.14.0-linux-x64.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4333575,
       "digest": "sha256:8f24412fb32322bc84273447c8b568614fc3aa25abb7e0d825f1de641c0dfce8",
-      "download_count": 1,
+      "download_count": 18,
       "created_at": "2026-12-31T20:30:11Z",
       "updated_at": "2026-12-31T20:30:12Z",
       "browser_download_url": "https://github.com/MervinPraison/PraisonAI/releases/download/v4.14.0/PraisonAI-v4.14.0-linux-x64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3479039,
       "digest": "sha256:cce52dbe38dfd07508c92cc4ab55a7f9ecde3143dbd47d67d41c9864b64aceae",
-      "download_count": 2,
+      "download_count": 19,
       "created_at": "2026-12-31T20:35:15Z",
       "updated_at": "2026-12-31T20:35:15Z",
       "browser_download_url": "https://github.com/MervinPraison/PraisonAI/releases/download/v4.14.0/PraisonAI-v4.14.0-macos-apple-silicon.dmg"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3733849,
       "digest": "sha256:4548fd96acecd7e26c59a3b97f8461c768f9ccef04a2da17d7863bc409dd2282",
-      "download_count": 2,
+      "download_count": 19,
       "created_at": "2026-12-31T20:47:29Z",
       "updated_at": "2026-12-31T20:47:37Z",
       "browser_download_url": "https://github.com/MervinPraison/PraisonAI/releases/download/v4.14.0/PraisonAI-v4.14.0-macos-intel.dmg"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2782478,
       "digest": "sha256:91c9975c677ebf1c41c6f643fad76ee7c4f57c2fe4a96e5edcbe18144907c45b",
-      "download_count": 8,
+      "download_count": 27,
       "created_at": "2026-12-31T20:37:25Z",
       "updated_at": "2026-12-31T20:37:26Z",
       "browser_download_url": "https://github.com/MervinPraison/PraisonAI/releases/download/v4.14.0/PraisonAI-v4.14.0-windows-x64-setup.exe"
